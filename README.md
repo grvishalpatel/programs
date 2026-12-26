@@ -1,4 +1,4 @@
-#  100 Java Programs
+#  Java Programs
 
 > A hands-on collection of 100 Java programs created to strengthen programming fundamentals, logical thinking, and problem-solving skills.
 
@@ -166,7 +166,7 @@ This repository is therefore both a **practice collection and a record of my pro
 
 **Vishal Patel**
 
-GitHub: [@vishalpatelspidermangit](https://github.com/vishalpatelspidermangit)
+GitHub: [@vishalpatelspidermangit](https://github.com/grvishalpatel)
 
 ---
 
